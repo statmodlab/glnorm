@@ -1,0 +1,26 @@
+# Normalize source and documentation line endings
+* text=auto
+*.R text eol=lf
+*.Rd text eol=lf
+*.md text eol=lf
+*.cff text eol=lf
+DESCRIPTION text eol=lf
+NAMESPACE text eol=lf
+inst/CITATION text eol=lf
+
+# Binary computational results and figures
+*.rds binary
+*.RDS binary
+*.rda binary
+*.RData binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.zip binary
+
+# Tabular archived results and repository configuration
+results/**/*.csv -text
+.Rbuildignore text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf

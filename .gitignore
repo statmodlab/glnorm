@@ -1,0 +1,21 @@
+# Local R and RStudio files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Renviron
+
+# Package build and check artifacts
+/*.tar.gz
+/*.zip
+/*.Rcheck/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Outputs of new studies (not manuscript results)
+/results_new/
+
+# Local graphics output
+Rplots.pdf

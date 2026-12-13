@@ -1,0 +1,11 @@
+^results$
+^results_new$
+^LICENSE$
+^CITATION\.cff$
+^\.gitattributes$
+^.*\.Rproj$
+^\.Rproj\.user$
+^\.Renviron$
+^.*\.tar\.gz$
+^.*\.Rcheck$
+^Rplots\.pdf$

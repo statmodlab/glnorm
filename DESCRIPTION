@@ -1,0 +1,34 @@
+Package: glnorm
+Type: Package
+Title: Generalized Lambert-Normal Distribution
+Version: 0.1.0
+Authors@R:
+    person(
+        given = "Yuri A.",
+        family = "Iriarte",
+        role = c("aut", "cre"),
+        email = "yuri.iriarte@uantof.cl"
+    )
+Description:
+    Provides functions for the generalized Lambert-normal distribution
+    for modeling unimodal and bimodal continuous data. The package includes
+    density, distribution, quantile and random generation functions,
+    distributional moments, geometric shape analysis, multi-start maximum
+    likelihood estimation, parametric bootstrap goodness-of-fit assessment,
+    and comparison with alternative continuous probability models.
+License: GPL-3
+Encoding: UTF-8
+Imports:
+    graphics,
+    numDeriv,
+    parallel,
+    stats,
+    utils
+Suggests:
+    mclust,
+    openintro,
+    palmerpenguins,
+    tools
+URL: https://github.com/statmodlab/glnorm
+BugReports: https://github.com/statmodlab/glnorm/issues
+Config/roxygen2/version: 8.1.2
