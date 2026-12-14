@@ -29,6 +29,7 @@ Suggests:
     openintro,
     palmerpenguins,
     tools
-URL: https://github.com/statmodlab/glnorm
+URL: https://github.com/statmodlab/glnorm,
+    https://doi.org/10.5281/zenodo.25169270
 BugReports: https://github.com/statmodlab/glnorm/issues
 Config/roxygen2/version: 8.1.2

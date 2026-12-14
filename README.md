@@ -1,5 +1,8 @@
 # glnorm
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25169270.svg)](https://doi.org/10.5281/zenodo.25169270)
+[![License: GPL-3](https://img.shields.io/badge/License-GPL--3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0.html)
+
 `glnorm` is an R package for the generalized Lambert-normal (GLN) distribution, a four-parameter continuous probability model capable of representing unimodal and bimodal densities without an explicit finite-mixture representation.
 
 The package provides tools for probability evaluation, random generation, distributional moments, geometric shape analysis, maximum likelihood estimation, model comparison, and parametric bootstrap goodness-of-fit assessment.
@@ -14,14 +17,14 @@ remotes::install_local(".")
 library(glnorm)
 ```
 
-Once the GitHub repository is public, the package will also be installable using:
+The package can also be installed from GitHub using:
 
 ```r
 remotes::install_github("statmodlab/glnorm")
 library(glnorm)
 ```
 
-For a specific released version, use `ref = "v0.1.0"` in `install_github()` once that tag is available. Installing the package is sufficient for its statistical functions; reproducing the manuscript also requires the full repository, including the archived results.
+To install the archived version, use `remotes::install_github("statmodlab/glnorm", ref = "v0.1.0")`. Installing the package is sufficient for its statistical functions; reproducing the manuscript also requires the full repository, including the archived results.
 
 ## Main functions
 
@@ -222,11 +225,16 @@ After loading the package, consult the help pages for arguments, return values, 
 
 ## Repository and archived software
 
-The planned public repository is [statmodlab/glnorm](https://github.com/statmodlab/glnorm). A versioned release will be archived in Zenodo once the repository is connected. The permanent archive link and DOI will be added after publication.
+The public source repository is [statmodlab/glnorm](https://github.com/statmodlab/glnorm). The first release is available on [GitHub (v0.1.0)](https://github.com/statmodlab/glnorm/releases/tag/v0.1.0) and is permanently archived in Zenodo.
+
+- All versions (concept DOI): [10.5281/zenodo.25169270](https://doi.org/10.5281/zenodo.25169270).
+- Version 0.1.0: [10.5281/zenodo.25169271](https://doi.org/10.5281/zenodo.25169271).
+
+For exact reproduction, download the full version 0.1.0 archive, including `results/`, rather than only the installed R package.
 
 ## Citation
 
-Iriarte, Y. A. (2026). *glnorm: Generalized Lambert-Normal Distribution*. R package version 0.1.0 (development version).
+Iriarte, Y. A. (2026). *glnorm: Generalized Lambert-Normal Distribution* (Version 0.1.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25169271
 
 The package citation can also be obtained in R:
 
@@ -234,7 +242,7 @@ The package citation can also be obtained in R:
 citation("glnorm")
 ```
 
-A permanent software DOI and the manuscript reference will be added when available.
+For reproducible research, cite the DOI of the specific software version used. The manuscript reference will be added when available.
 
 ## License
 

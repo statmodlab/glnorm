@@ -1,7 +1,11 @@
 bibentry(
   bibtype = "Manual",
+  key = "Iriarte2026glnorm",
   title = "glnorm: Generalized Lambert-Normal Distribution",
   author = person(given = "Yuri A.", family = "Iriarte"),
-  note = paste("R package version", meta$Version),
-  url = "https://github.com/statmodlab/glnorm"
+  year = "2026",
+  note = "R package version 0.1.0",
+  publisher = "Zenodo",
+  doi = "10.5281/zenodo.25169271",
+  url = "https://doi.org/10.5281/zenodo.25169271"
 )

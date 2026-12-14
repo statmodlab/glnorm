@@ -7,5 +7,7 @@ authors:
     family-names: "Iriarte"
 version: "0.1.0"
 license: GPL-3.0-only
-repository-code: "https://github.com/statmodlab/glnorm"
-url: "https://github.com/statmodlab/glnorm"
+date-released: 2026-12-14
+doi: 10.5281/zenodo.25169271
+repository-code: https://github.com/statmodlab/glnorm
+url: https://doi.org/10.5281/zenodo.25169270
